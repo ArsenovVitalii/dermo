@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель - Учусь.РФ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .container { max-width: 1200px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👑 Панель администратора</h1>
+        <p><strong>Логин:</strong> Admin26 | <strong>Пароль:</strong> Demo20</p>
+
+        <input type="text" id="filterInput" placeholder="🔍 Фильтр по статусу">
+
+        <table id="applicationsTable">
+            <thead><tr><th>Пользователь</th><th>Курс</th><th>Статус</th><th>Действие</th></tr></thead>
+            <tbody>
+                <tr><td>Иванов Петр</td><td>Охрана труда</td><td class="status">Новая</td><td><button class="changeStatus">→ Идет обучение</button></td></tr>
+                <tr><td>Сидорова Анна</td><td>Переподготовка</td><td class="status">Идет обучение</td><td><button class="changeStatus">→ Завершено</button></td></tr>
+                <tr><td>Кузнецов Дмитрий</td><td>Повышение квалификации</td><td class="status">Новая</td><td><button class="changeStatus">→ Идет обучение</button></td></tr>
+            </tbody>
+        </table>
+        <p><a href="login.html">🚪 Выйти</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

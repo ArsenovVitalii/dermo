@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новая заявка - Учусь.РФ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Новая заявка</h1>
+        <form id="applicationForm">
+            <select id="courseSelect" required>
+                <option value="">Выберите курс</option>
+                <option>Курс повышения квалификации</option>
+                <option>Курс переподготовки</option>
+                <option>Курс по охране труда</option>
+            </select>
+            <input type="date" id="startDate" required>
+            <select id="paymentSelect" required>
+                <option value="">Способ оплаты</option>
+                <option>Банковская карта</option>
+                <option>Наличные</option>
+                <option>Безналичный расчёт</option>
+            </select>
+            <button type="submit">Отправить заявку</button>
+        </form>
+        <p><a href="dashboard.html">← Назад</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

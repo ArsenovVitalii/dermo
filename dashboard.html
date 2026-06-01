@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Учусь.РФ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Личный кабинет</h1>
+
+        <h2>Мои заявки</h2>
+        <div class="card">Курс: Повышение квалификации | Статус: ✅ Обучение завершено</div>
+        <div class="card">Курс: Охрана труда | Статус: 🔄 Идет обучение</div>
+        <div class="card">Курс: Переподготовка | Статус: 🆕 Новая</div>
+
+        <h2>Оставить отзыв</h2>
+        <textarea id="reviewText" placeholder="Напишите отзыв..." rows="3"></textarea>
+        <button id="submitReview">Отправить отзыв</button>
+
+        <h2>Курсы</h2>
+        <div class="slider">
+            <img src="assets/slider1.jpg" alt="Курс 1">
+            <img src="assets/slider2.jpg" alt="Курс 2">
+            <img src="assets/slider3.jpg" alt="Курс 3">
+            <img src="assets/slider4.jpg" alt="Курс 4">
+        </div>
+        <div class="slider-controls">
+            <button id="prevSlide">◀ Назад</button>
+            <button id="nextSlide">Вперёд ▶</button>
+        </div>
+
+        <p><a href="application.html">➕ Новая заявка</a></p>
+        <p><a href="login.html">🚪 Выйти</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
